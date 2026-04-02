@@ -1,0 +1,5 @@
+Flask==2.2.5
+Flask
+flask_login
+flask_sqlalchemy
+flask_prometheus_metrics
